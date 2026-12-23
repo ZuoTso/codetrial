@@ -1,0 +1,18 @@
+{
+  "base": "ccdc76c7f6a544d1d3a34684942ac47119ca79c5",
+  "head": "2df8287567b466fe66500e6640729692ffd10877",
+  "pr_text_lines": 381,
+  "large_commits": [
+    {
+      "sha": "2df8287567b466fe66500e6640729692ffd10877",
+      "text_lines": 381
+    }
+  ],
+  "coverage_complete": true,
+  "unmeasured_commits": [],
+  "required": true,
+  "status": "pending",
+  "schema_version": 1,
+  "change_id": "I3cd4e80e488fce6b6d92ebf9eaf1b7f966964a1b",
+  "workbench_started": false
+}
